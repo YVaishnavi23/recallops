@@ -1,0 +1,49 @@
+.recommendation__card {
+  padding: 16px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--memory);
+  border-radius: var(--radius-md);
+}
+
+.recommendation__title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+
+.recommendation__description {
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.55;
+  margin-bottom: 12px;
+}
+
+.recommendation__meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.recommendation__confidence {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 20px;
+}
+
+.recommendation__confidence--high {
+  color: var(--success);
+  background: var(--success-subtle);
+}
+
+.recommendation__confidence--medium {
+  color: #ffb900;
+  background: rgba(255, 185, 0, 0.12);
+}
+
+.recommendation__time {
+  font-size: 11px;
+  color: var(--text-muted);
+}

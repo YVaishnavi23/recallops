@@ -1,0 +1,40 @@
+:root {
+  --bg-base: #0b0f19;
+  --bg-elevated: #141925;
+  --bg-subtle: #1c2333;
+  --bg-hover: #252d3d;
+  --bg-input: #1a2030;
+
+  --primary: #0078d4;
+  --primary-hover: #106ebe;
+  --primary-subtle: rgba(0, 120, 212, 0.12);
+
+  --memory: #8764b8;
+  --memory-subtle: rgba(135, 100, 184, 0.12);
+
+  --success: #54b054;
+  --success-subtle: rgba(84, 176, 84, 0.12);
+
+  --text-primary: #ffffff;
+  --text-secondary: #c8c6c4;
+  --text-muted: #8a8886;
+
+  --border: #2d3748;
+  --border-subtle: #232b3b;
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.24);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.32);
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  --font-display: 'Segoe UI', 'Segoe UI Variable', system-ui, sans-serif;
+  --font-mono: 'Cascadia Code', 'Consolas', monospace;
+
+  --sidebar-width: 260px;
+  --context-width: 320px;
+
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+}

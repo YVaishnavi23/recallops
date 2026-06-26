@@ -1,0 +1,55 @@
+.chat-input {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 4px;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  transition: border-color var(--transition-fast);
+}
+
+.chat-input:focus-within {
+  border-color: var(--primary);
+}
+
+.chat-input__field {
+  flex: 1;
+  padding: 12px 14px;
+  font-size: 14px;
+  color: var(--text-primary);
+  background: transparent;
+  resize: none;
+  min-height: 44px;
+  max-height: 120px;
+  line-height: 1.5;
+}
+
+.chat-input__field::placeholder {
+  color: var(--text-muted);
+}
+
+.chat-input__send {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  margin: 2px;
+  color: #fff;
+  background: var(--primary);
+  border-radius: var(--radius-md);
+  transition: background var(--transition-fast), opacity var(--transition-fast);
+}
+
+.chat-input__send:hover:not(:disabled) {
+  background: var(--primary-hover);
+}
+
+.chat-input__send:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
